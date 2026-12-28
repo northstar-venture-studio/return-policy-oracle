@@ -1,5 +1,7 @@
 # Return-Policy Verifier (Return Policy Oracle)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-northstar-venture-studio-return-policy-oracle-9adbe239/badge.svg)](https://www.tensorblock.co/mcp/servers/github-northstar-venture-studio-return-policy-oracle-9adbe239)
+
 Pre-checkout return-policy checks for shopping agents. Return-Policy Verifier answers two questions before an agent buys:
 
 - **`verify_return_policy`**: a merchant's return window, who pays return shipping, restocking fees (percent and estimated dollars), final-sale and category exceptions, and whether an item is still inside the window given days since delivery. Returns a `LOW_RISK` / `CAUTION` / `HIGH_FRICTION` / `UNVERIFIED` verdict, the source URL, the last-verified date, and whether the answer came from the curated dated table, a live policy-page parse, or caller-supplied policy text.
