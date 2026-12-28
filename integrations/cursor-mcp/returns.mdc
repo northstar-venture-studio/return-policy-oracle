@@ -1,0 +1,13 @@
+---
+description: Check merchant return windows, restocking fees and return risk with Return-Policy Verifier before recommending or checking out a purchase
+alwaysApply: false
+---
+
+# Return-Policy Verifier
+
+Before recommending a purchase or checking out, call the `return-policy-oracle` MCP server (https://returns.northstarventurestudio.com/mcp):
+
+1. Call `verify_return_policy` with the `merchant`, and `category`, `order_value_usd` and `days_since_delivery` when known. Report the return window, who pays return shipping, restocking fees, exceptions, the verdict, the source URL and the last-verified date. If the result is `HIGH_FRICTION` or `UNVERIFIED`, say so before any checkout step.
+2. When the user is choosing between merchants, call `compare_return_risk` with 2 to 5 `merchants` and the `category` and `price_usd`, and report the ranking and the recommended merchant.
+3. For a merchant outside the curated table, pass `policy_url` (https) or `policy_text` if available, and note that such results have low confidence.
+4. Treat results as informational, not legal advice. Keep the Ed25519 receipt with the recommendation when the user wants an auditable record.

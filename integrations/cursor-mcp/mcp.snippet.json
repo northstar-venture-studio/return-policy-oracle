@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "return-policy-oracle": {
+      "url": "https://returns.northstarventurestudio.com/mcp"
+    }
+  }
+}

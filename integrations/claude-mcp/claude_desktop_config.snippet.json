@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "return-policy-oracle": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://returns.northstarventurestudio.com/mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.northstar-venture-studio/return-policy-oracle",
+  "title": "Return-Policy Verifier",
+  "description": "Pre-checkout return-policy, restocking-fee and return-risk checks for shopping agents.",
+  "repository": {
+    "url": "https://github.com/northstar-venture-studio/return-policy-oracle",
+    "source": "github"
+  },
+  "websiteUrl": "https://returns.northstarventurestudio.com/llms.txt",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://returns.northstarventurestudio.com/mcp"
+    }
+  ]
+}
