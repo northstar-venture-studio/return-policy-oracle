@@ -1,6 +1,6 @@
 # Return-Policy Verifier (Return Policy Oracle)
 
-**[Also available on Apify](https://apify.com/northstarventurestudio/return-policy-oracle)** — run this tool from Apify Store with a prefilled example, or connect to its MCP server using your Apify account.
+**[Use the live Return-Policy Verifier](https://returns.northstarventurestudio.com)** — call the HTTP API or connect to its MCP server at `https://returns.northstarventurestudio.com/mcp`. No API key is required for the free tier.
 
 Pre-checkout return-policy checks for shopping agents. Return-Policy Verifier answers two questions before an agent buys:
 
